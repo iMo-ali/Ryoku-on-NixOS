@@ -4,7 +4,7 @@
   inputs = {
     ryokuUpstream.follows = "ryokuHyperion";
     # Updated with nix/sync/ryoku-commit by nix/sync/ryoku-sync.
-    ryokuHyperion.url = "github:Ryoku-dev/ryoku/4cf198f78f84f1c1ef440de71d1aac44584cdfe1";
+    ryokuHyperion.url = "github:Ryoku-dev/ryoku/4168f6a5af43b58997d11956b528f6f6d6a670c2";
     ryokuHyperion.inputs.bibataMaterialSrc.follows = "bibataMaterialSrc";
     ryokuHyperion.inputs.skwdWall.inputs.nixpkgs.follows = "ryokuHyperion/nixpkgs";
     umbriel = {
